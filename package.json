@@ -1,0 +1,1 @@
+{"description":"VLESS over WebSocket node with subscription endpoint","engines":{"node":">=18"},"main":"server.js","name":"vless-node","private":true,"scripts":{"start":"node server.js","test":"node test.js"},"version":"1.0.0"}
